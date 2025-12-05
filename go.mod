@@ -6,6 +6,6 @@ require github.com/skeptycal/goutil/repo/errorlogger v0.0.0-20220415172223-6f2a7
 
 require (
 	github.com/pkg/errors v0.9.1 // indirect
-	github.com/sirupsen/logrus v1.8.1 // indirect
-	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
+	github.com/sirupsen/logrus v1.8.3 // indirect
+	golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8 // indirect
 )
